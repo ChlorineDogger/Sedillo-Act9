@@ -1,0 +1,50 @@
+Logs:
+Hostname: Chlorine Dogger
+IP Address: 10.6.5.07
+
+User Activity Logs:
+help
+hostname -I
+ip a\
+ip a
+ip route
+ping https://www.sinrevilo.moc
+traceroute https://www.sinrevilo.moc
+ip a
+ip route
+hostname -I
+ping 10.6.5.07
+ip route
+
+
+
+
+
+ip a
+hostname -I
+ping 10.6.5.07
+ping https://www.sinrevilo.moc
+traceroute https://www. sinrevilo.moc
+nslookup sinrevilo.moc
+dig 89.562.167.1
+nslookup sinrevilo.moc
+dig sinrevilo.moc
+nmap sinrevilo.moc
+nmap 89.562.167.1
+nmap -A sinrevilo.moc
+nmap -sV sinrevilo.moc
+nmap -sV89.562.167.1
+nmap -A 89.562.167.1
+tcpdump -i Ethernet
+arp-scan --localnet
+sudo arp-scan --localnet
+Ls
+ls
+cat
+cat activity_log.txt
+cat activity_real.txt
+cat activity_10_log.txt
+wget
+wget ip a
+wget cat activity_10_log.txt
+wget activity_10_log.txt
